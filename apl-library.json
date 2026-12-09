@@ -1,20 +1,20 @@
 {
-  "name": "kanaries_track",
-  "package": "kanaries_track",
-  "version": "1.0.0",
-  "title": "مكتبة kanaries_track — مكتبة kanaries_track للغة APL للغة APL",
-  "description": "مكتبة kanaries_track للغة APL. كلمات عربية للغة APL تلف حزمة kanaries_track.",
-  "entry": "kanaries_track_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kanaries_track"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kanaries_track"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kanaries_track"
+ "name": "kanaries_track",
+ "package": "kanaries_track",
+ "version": "1.0.0",
+ "title": "مكتبة kanaries_track للغة APL",
+ "description": "مكتبة kanaries_track للغة APL. كلمات عربية للغة APL تلف حزمة kanaries_track.",
+ "entry": "kanaries_track_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kanaries_track"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kanaries_track"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kanaries_track"
 }
